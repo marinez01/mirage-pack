@@ -3,3 +3,4 @@
 - 2026-02-07: wire up wallet connect
 - 2026-02-07: style landing page
 - 2026-02-07: fix nonce handling in mint
+- 2026-02-08: add .env.example
