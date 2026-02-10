@@ -5,3 +5,4 @@
 - 2026-02-07: fix nonce handling in mint
 - 2026-02-08: add .env.example
 - 2026-02-09: fix mint logic edge case
+- 2026-02-10: fix nonce handling in mint
