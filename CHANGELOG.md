@@ -7,3 +7,4 @@
 - 2026-02-09: fix mint logic edge case
 - 2026-02-10: fix nonce handling in mint
 - 2026-02-10: add pinata upload helper
+- 2026-02-10: optimize tokenURI loop
