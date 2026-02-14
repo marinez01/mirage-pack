@@ -9,3 +9,4 @@
 - 2026-02-10: add pinata upload helper
 - 2026-02-10: optimize tokenURI loop
 - 2026-02-14: clean up unused imports
+- 2026-02-14: update license headers
