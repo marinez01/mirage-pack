@@ -10,3 +10,4 @@
 - 2026-02-10: optimize tokenURI loop
 - 2026-02-14: clean up unused imports
 - 2026-02-14: update license headers
+- 2026-02-18: style landing page
