@@ -12,3 +12,4 @@
 - 2026-02-14: update license headers
 - 2026-02-18: style landing page
 - 2026-03-02: add metadata generation script
+- 2026-03-02: update contract compiler
