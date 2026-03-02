@@ -13,3 +13,4 @@
 - 2026-02-18: style landing page
 - 2026-03-02: add metadata generation script
 - 2026-03-02: update contract compiler
+- 2026-03-02: optimize tokenURI loop
