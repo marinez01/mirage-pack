@@ -17,3 +17,4 @@
 - 2026-03-05: clean up unused imports
 - 2026-03-14: optimize tokenURI loop
 - 2026-03-14: add batch mint support
+- 2026-03-14: add tests for the allowlist
