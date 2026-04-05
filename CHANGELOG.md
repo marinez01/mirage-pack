@@ -20,3 +20,4 @@
 - 2026-03-14: add tests for the allowlist
 - 2026-03-18: fix nonce handling in mint
 - 2026-03-19: add batch mint support
+- 2026-04-05: update contract compiler
