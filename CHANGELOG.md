@@ -23,3 +23,4 @@
 - 2026-04-05: update contract compiler
 - 2026-04-05: tweak gas limits in config
 - 2026-04-05: bump dependency versions
+- 2026-04-06: clean up unused imports
