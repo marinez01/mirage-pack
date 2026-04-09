@@ -25,3 +25,4 @@
 - 2026-04-05: bump dependency versions
 - 2026-04-06: clean up unused imports
 - 2026-04-09: add metadata generation script
+- 2026-04-09: add metadata generation script
