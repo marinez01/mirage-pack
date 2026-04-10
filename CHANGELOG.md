@@ -27,3 +27,4 @@
 - 2026-04-09: add metadata generation script
 - 2026-04-09: add metadata generation script
 - 2026-04-09: reduce contract size
+- 2026-04-10: reduce contract size
