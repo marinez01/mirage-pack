@@ -30,3 +30,4 @@
 - 2026-04-10: reduce contract size
 - 2026-04-10: wire up wallet connect
 - 2026-04-10: add .env.example
+- 2026-04-12: add opensea metadata fields
