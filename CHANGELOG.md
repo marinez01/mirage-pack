@@ -34,3 +34,4 @@
 - 2026-04-15: add collection config
 - 2026-05-17: bump dependency versions
 - 2026-05-18: update README with setup instructions
+- 2026-05-18: add security notes
