@@ -36,3 +36,4 @@
 - 2026-05-18: update README with setup instructions
 - 2026-05-18: add security notes
 - 2026-06-02: fix mint logic edge case
+- 2026-06-03: style landing page
