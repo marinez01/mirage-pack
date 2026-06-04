@@ -38,3 +38,4 @@
 - 2026-06-02: fix mint logic edge case
 - 2026-06-03: style landing page
 - 2026-06-04: fix royalty calculation
+- 2026-06-04: add collection config
