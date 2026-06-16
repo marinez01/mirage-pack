@@ -41,3 +41,4 @@
 - 2026-06-04: add collection config
 - 2026-06-16: add metadata generation script
 - 2026-06-16: tweak gas limits in config
+- 2026-06-16: add CI workflow
