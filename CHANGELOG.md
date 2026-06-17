@@ -42,3 +42,4 @@
 - 2026-06-16: add metadata generation script
 - 2026-06-16: tweak gas limits in config
 - 2026-06-16: add CI workflow
+- 2026-06-17: style landing page
