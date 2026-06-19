@@ -44,3 +44,4 @@
 - 2026-06-16: add CI workflow
 - 2026-06-17: style landing page
 - 2026-06-17: configure hardhat network
+- 2026-06-19: add security notes
