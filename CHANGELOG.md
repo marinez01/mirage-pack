@@ -45,3 +45,4 @@
 - 2026-06-17: style landing page
 - 2026-06-17: configure hardhat network
 - 2026-06-19: add security notes
+- 2026-06-22: update contract compiler
