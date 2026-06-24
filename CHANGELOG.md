@@ -47,3 +47,4 @@
 - 2026-06-19: add security notes
 - 2026-06-22: update contract compiler
 - 2026-06-24: add tests for the allowlist
+- 2026-06-24: add metadata generation script
