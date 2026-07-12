@@ -48,3 +48,4 @@
 - 2026-06-22: update contract compiler
 - 2026-06-24: add tests for the allowlist
 - 2026-06-24: add metadata generation script
+- 2026-07-12: clean up unused imports
