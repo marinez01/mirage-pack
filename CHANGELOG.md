@@ -50,3 +50,4 @@
 - 2026-06-24: add metadata generation script
 - 2026-07-12: clean up unused imports
 - 2026-07-16: configure hardhat network
+- 2026-07-16: improve error handling in deploy script
