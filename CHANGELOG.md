@@ -55,3 +55,4 @@
 - 2026-07-17: add collection config
 - 2026-07-21: add collection config
 - 2026-07-22: wire up wallet connect
+- 2026-07-23: update README with setup instructions
