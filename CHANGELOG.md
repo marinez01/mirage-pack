@@ -59,3 +59,4 @@
 - 2026-07-23: tweak gas limits in config
 - 2026-07-23: fix royalty calculation
 - 2026-07-24: add tests for the allowlist
+- 2026-07-24: wire up wallet connect
